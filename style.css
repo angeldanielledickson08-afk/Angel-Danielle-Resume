@@ -1,0 +1,68 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #c9c7d0;
+    color: #333;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 1em 0;
+    text-align: center;
+}
+
+nav {
+    background-color: #600cce;
+    color: #e3e1e2;
+    padding: 0.5em 0;
+}
+
+nav ul {
+    padding: 0;
+    list-style: none;
+    text-align: center;
+}
+
+nav li {
+    display: inline;
+    margin: 0 1em;
+}
+
+nav a {
+    color: #f3f1f1;
+    text-decoration: none;
+}
+
+main {
+    padding: 1em;
+   .profile-image {
+    width: 400px; /* Adjust the size as needed */
+    height: 400px; /* Adjust the size as needed */
+    border-radius: 100%; /* This makes the image a circle */
+    overflow: hidden; /* Ensures the image stays within the circle */
+    margin: 0 auto; /* Centers the div horizontally */
+    margin-bottom: 10px; /* Add some space below the image */
+}
+
+.profile-image img {
+    width: 100%; /* Make the image fill the container */
+    height: 100%; /* Maintain aspect ratio */
+    object-fit: cover; /* Remove any extra space below the image */
+}
+}
+
+section {
+    margin-bottom: 2em;
+    padding: 1em;
+    background-color: #fff;
+    border: 1px solid #ddd;
+}
+
+footer {
+    text-align: center;
+    padding: 1em 0;
+    background-color: #333;
+    color: #fff;
+}
